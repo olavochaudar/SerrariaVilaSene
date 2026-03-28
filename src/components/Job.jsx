@@ -41,7 +41,7 @@ const Job = () => {
             <div>
               <h3 className="text-white font-black text-3xl md:text-5xl uppercase tracking-tighter mb-4 leading-none">
                 EUCALIPTO <br />
-                <span className="text-yellow-400">TRATADO & CORTE</span>
+                <span className="text-yellow-400">PLAINA DE MADEIRA & CORTE</span>
               </h3>
               <p className="text-zinc-400 text-base md:text-lg leading-relaxed font-light">
                 Cortes milimétricos e beneficiamento sob medida para sua obra não parar. Nossa madeira une a resistência da natureza com a precisão industrial.
