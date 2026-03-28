@@ -1,7 +1,7 @@
 import React from 'react';
 
 const Produtos = () => {
-  const whatsappLink = "https://wa.me/5515996599321";
+  const whatsappLink = "https://wa.me/5515996059894";
 
   const listaProdutos = [
     {

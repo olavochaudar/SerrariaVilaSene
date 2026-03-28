@@ -2,7 +2,7 @@ import React from 'react';
 import { FaInstagram, FaWhatsapp, FaMapMarkerAlt, FaChevronRight } from "react-icons/fa";
 
 const Footer = () => {
-  const whatsapp1 = "https://wa.me/5515996599321";
+  const whatsapp1 = "https://wa.me/5515996059894";
   const whatsapp2 = "https://wa.me/5515997502085";
 
   return (
